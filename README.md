@@ -47,3 +47,7 @@
 **用户分层与留存**
 
 ![DataInsight 用户分层与留存](assets/datainsight-users.png)
+
+## 4. QualityHub｜软件测试与自动化测试开发
+
+[查看测试项目与压测成果](qualityhub/)：Pytest 接口回归、Playwright UI 回归、JMeter 并发库存与性能验证。
